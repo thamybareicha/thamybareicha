@@ -39,13 +39,14 @@ const about = (m) => `<div style="border-radius: ${m ? 24 : 28}px; padding: ${m 
   <p style="font-size: ${m ? 16 : 19}px; line-height: 1.5">${c.about.text}</p>
 </div>`
 
-// Two per row, touching. The gap between tiles is transparent space inside each image.
+// Two per row, touching (or one, when `wide`). The gap between tiles is transparent space inside each image.
 const product = (p, i, m) => {
   const g = m ? 5 : 7
-  return `<div style="padding: 0 ${i % 2 ? 0 : g}px ${g * 2}px ${i % 2 ? g : 0}px"><div style="position: relative; overflow: hidden; height: ${m ? 212 : 300}px; border-radius: ${m ? 22 : 28}px; padding: ${m ? '18px 14px 0 16px' : '28px 30px'}; color: ${p.fg}; background: radial-gradient(circle at 76% 76%, ${p.light}, ${p.bg} 64%)">
+  const side = p.wide ? '0 0 0 0' : `0 ${i % 2 ? 0 : g}px ${g * 2}px ${i % 2 ? g : 0}px`
+  return `<div style="padding: ${side}"><div style="position: relative; overflow: hidden; height: ${m ? (p.wide ? 170 : 212) : (p.wide ? 270 : 300)}px; border-radius: ${m ? 22 : 28}px; padding: ${m ? '18px 14px 0 16px' : '28px 30px'}; color: ${p.fg}; background: radial-gradient(circle at 76% 76%, ${p.light}, ${p.bg} 64%)">
     <strong class="big" style="display: block; font-size: ${m ? 22 : 42}px">${p.name}</strong>
-    <span style="display: block; margin-top: ${m ? 7 : 12}px; max-width: ${m ? 'none' : '260px'}; font-size: ${m ? 13 : 17}px; line-height: 1.35; font-weight: 500">${p.text}</span>
-    <img src="${pic(p.id)}" alt="" style="position: absolute; width: ${p.size[m ? 1 : 0]}px; right: ${m ? -8 : -14}px; bottom: ${m ? -14 : -34}px; filter: drop-shadow(0 ${m ? '10px 10px' : '24px 20px'} rgba(8,3,50,.3))">
+    <span style="display: block; margin-top: ${m ? 7 : 12}px; max-width: ${m ? (p.wide ? '170px' : 'none') : (p.wide ? '330px' : '260px')}; font-size: ${m ? 13 : 17}px; line-height: 1.35; font-weight: 500">${p.text}</span>
+    <img src="${pic(p.id)}" alt="" style="position: absolute; width: ${p.size[m ? 1 : 0]}px; right: ${p.wide ? (m ? 6 : 40) : m ? -8 : -14}px; bottom: ${m ? -14 : -34}px; filter: drop-shadow(0 ${m ? '10px 10px' : '24px 20px'} rgba(8,3,50,.3))">
   </div></div>`
 }
 
@@ -119,7 +120,7 @@ ${layers.map((id, i) => `<image class="l${i}" href="${pic(id)}" x="${x}" y="${y}
   await both('experience', experience(m))
   await save('stack', stack(m))
   await save('studying', studying(m))
-  for (const [i, p] of c.products.entries()) await save(p.id, product(p, i, m), width / 2)
+  for (const [i, p] of c.products.entries()) await save(p.id, product(p, i, m), p.wide ? width : width / 2)
   for (const [i, b] of c.buttons.entries()) await save(b[0], button(b, i, m), width / 3)
   await page.close()
   console.log(format, 'done')
