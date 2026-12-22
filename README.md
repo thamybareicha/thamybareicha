@@ -1,134 +1,30 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/thamybareicha/thamybareicha/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/thamybareicha/thamybareicha/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/thamybareicha/thamybareicha/output/pacman-contribution-graph.svg">
-</picture>
+<!-- The images are drawn by profile/source (edit content.mjs, then npm run build). -->
 
-###
+<p><a href="https://portfolio.thamyrisbareicha.com.br"><picture><source media="(max-width: 600px)" srcset="profile/phone/hero.svg"><img src="profile/desktop/hero.svg" width="100%" alt="Thamyris Bareicha, full stack developer. I build SaaS products from interface to database, with AI where it saves people time."></picture></a></p>
 
-<h1 align="center">👋 Oie! Tudo bem?</h1>
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/phone/about-dark.webp"><source media="(max-width: 600px)" srcset="profile/phone/about.webp"><source media="(prefers-color-scheme: dark)" srcset="profile/desktop/about-dark.webp"><img src="profile/desktop/about.webp" width="100%" alt="Hi, I'm Thamyris. I develop software for São Paulo's city government, where I built Antares on my own, and I work on SaaS products. Before code I spent years in technical support and customer success, so I start from the person using the screen. I also studied UX/UI."></picture></p>
 
-###
+<!-- CV: add the three PDFs to a folder named cv, then delete this line and the closing one below.
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/phone/title-cv-dark.webp"><source media="(max-width: 600px)" srcset="profile/phone/title-cv.webp"><source media="(prefers-color-scheme: dark)" srcset="profile/desktop/title-cv-dark.webp"><img src="profile/desktop/title-cv.webp" width="100%" alt="Download my CV"></picture></h3>
 
-<p align="center">Meu nome é Thamyris e eu sou desenvolvedora Fullstack. Atualmente curso Análise e desenvolvimento de sistemas.</p>
+<p><a href="cv/Thamyris_Bareicha_CV_EN.pdf"><picture><source media="(max-width: 600px)" srcset="profile/phone/cv-en.webp"><img src="profile/desktop/cv-en.webp" width="33.33%" alt="CV in English"></picture></a><a href="cv/Thamyris_Bareicha_CV_PT.pdf"><picture><source media="(max-width: 600px)" srcset="profile/phone/cv-pt.webp"><img src="profile/desktop/cv-pt.webp" width="33.33%" alt="CV em português"></picture></a><a href="cv/Thamyris_Bareicha_CV_ES.pdf"><picture><source media="(max-width: 600px)" srcset="profile/phone/cv-es.webp"><img src="profile/desktop/cv-es.webp" width="33.33%" alt="CV en español"></picture></a></p>
 
-###
+end of CV -->
 
-<p align="center">🎓 Graduanda em Análise e desenvolvimento de sistemas<br>🖥️ Formada publicidade e design gráfico, especialista em UI e UX<br>🎯 Objetivo: Me tornar uma profissional completa de criação de soluções, do design ao código</p>
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/phone/title-products-dark.webp"><source media="(max-width: 600px)" srcset="profile/phone/title-products.webp"><source media="(prefers-color-scheme: dark)" srcset="profile/desktop/title-products-dark.webp"><img src="profile/desktop/title-products.webp" width="100%" alt="Products"></picture></h3>
 
-###
+<p><a href="https://econocore.com.br"><picture><source media="(max-width: 600px)" srcset="profile/phone/econocore.webp"><img src="profile/desktop/econocore.webp" width="50%" alt="Econocore: personal and small business finances, sorted by AI. Live."></picture></a><a href="https://portfolio.thamyrisbareicha.com.br"><picture><source media="(max-width: 600px)" srcset="profile/phone/antares.webp"><img src="profile/desktop/antares.webp" width="50%" alt="Antares: cases and deadlines for the public sector."></picture></a><a href="https://portfolio.thamyrisbareicha.com.br"><picture><source media="(max-width: 600px)" srcset="profile/phone/mais-igreja.webp"><img src="profile/desktop/mais-igreja.webp" width="50%" alt="Mais Igreja: multi-tenant SaaS, built for four countries."></picture></a><a href="https://gestorcraft.com.br"><picture><source media="(max-width: 600px)" srcset="profile/phone/gestorcraft.webp"><img src="profile/desktop/gestorcraft.webp" width="50%" alt="GestorCraft: pricing, orders and stock for makers. Live."></picture></a></p>
 
-<p align="center">Atualmente estou estudando:</p>
-<div align="center">
-<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-<img src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-</div>  
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/phone/title-stack-dark.webp"><source media="(max-width: 600px)" srcset="profile/phone/title-stack.webp"><source media="(prefers-color-scheme: dark)" srcset="profile/desktop/title-stack-dark.webp"><img src="profile/desktop/title-stack.webp" width="100%" alt="Stack"></picture></h3>
 
-###
+<p><picture><source media="(max-width: 600px)" srcset="profile/phone/stack.webp"><img src="profile/desktop/stack.webp" width="100%" alt="Interface: TypeScript, React, Next.js, Tailwind CSS, shadcn/ui. Server: Node.js, NestJS, REST APIs, Server Actions, Docker. Data: PostgreSQL, Prisma, Supabase. Quality: Vitest, Playwright, GitHub Actions. UX/UI: Figma, research, prototypes."></picture></p>
 
-<h2 align="center">☑️ Stack atual</h2>
+<p><picture><source media="(max-width: 600px)" srcset="profile/phone/studying.webp"><img src="profile/desktop/studying.webp" width="100%" alt="Studying now: RAG, agents and MCP. AI Engineering, postgraduate programme, starting. Systems Analysis degree, expected March 2027. Already in production: Gemini, sorting transactions in Econocore."></picture></p>
 
-###
+<h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/phone/title-experience-dark.webp"><source media="(max-width: 600px)" srcset="profile/phone/title-experience.webp"><source media="(prefers-color-scheme: dark)" srcset="profile/desktop/title-experience-dark.webp"><img src="profile/desktop/title-experience.webp" width="100%" alt="Experience"></picture></h3>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nestjs" height="40" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=prisma" height="40" alt="prisma logo"  />
-</div>
+<p><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/phone/experience-dark.webp"><source media="(max-width: 600px)" srcset="profile/phone/experience.webp"><source media="(prefers-color-scheme: dark)" srcset="profile/desktop/experience-dark.webp"><img src="profile/desktop/experience.webp" width="100%" alt="2026, now: Software resident at SMUL, São Paulo city government. Built Antares on my own, from database to interface, and supported its rollout. 2025 to 2026: Software development intern at SMUL. 2023: Technology writer at Showmetech. 2022 to 2023: Technical support and customer success at Signa. 2017 to 2021: IT support at UnitedHealth Group."></picture></p>
 
-###
+**Relocating to Zaragoza, Spain.** Available before Q1 2028 with visa sponsorship. From Q1 2028, no sponsorship needed (EU citizenship expected).
 
-<h2 align="center">💻 Backend e Frontend</h2>
-
-###
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=react" height="40" alt="react logo"  />
-</div>
-
-###
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs" height="40" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=js" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ts" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=html" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=css" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="40" alt="tailwindcss logo"  />
-</div>
-
-###
-
-<h2 align="center">📊 Banco de dados e ORM</h2>
-
-###
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=prisma" height="40" alt="prisma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=supabase" height="40" alt="supabase logo"  />
-</div>
-
-###
-
-<h2 align="center">🖱Outros Conhecimentos</h2>
-
-###
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vercel" height="40" alt="vercel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=github" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=figma" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=ai" height="40" alt="adobeillustrator logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=notion" height="40" alt="notion logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=wordpress" height="40" alt="wordpress logo"  />
-</div>
-
-###
-
-<h2 align="center">Github Stats</h2>
-
-###
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app?username=thamybareicha&theme=nord&column=7&row=1&margin-w=10&margin-h=10&no-bg=true&no-frame=true&order=4" height="150" alt="trophy graph"  />
-</div>
-
-###
-
-<p align="left"></p>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thamybareicha&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=github_dark&locale=pt-br&hide_border=true&order=1&custom_title=Stats" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=thamybareicha&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=github_dark&hide_border=true&order=2&custom_title=Linguagens%20mais%20usadas" height="150" alt="languages graph"  />
-</div>
-
-###
+<p><a href="https://portfolio.thamyrisbareicha.com.br"><picture><source media="(max-width: 600px)" srcset="profile/phone/portfolio.webp"><img src="profile/desktop/portfolio.webp" width="33.33%" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/thamyrisb"><picture><source media="(max-width: 600px)" srcset="profile/phone/linkedin.webp"><img src="profile/desktop/linkedin.webp" width="33.33%" alt="LinkedIn"></picture></a><a href="mailto:thamyris.abreu@outlook.com"><picture><source media="(max-width: 600px)" srcset="profile/phone/email.webp"><img src="profile/desktop/email.webp" width="33.33%" alt="Email"></picture></a></p>
