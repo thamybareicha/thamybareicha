@@ -37,7 +37,7 @@ export const studying = {
     ['MCP', 'A standard way to connect models to apps'],
   ],
   facts: [
-    ['AI Engineering', 'Postgraduate programme, planned'],
+    ['Data Engineering and AI', 'Postgraduate programme, 2027'],
     ['Systems Analysis', 'Degree, expected March 2027'],
     ['Already in production', 'Gemini in Econocore: classification, chat and analysis'],
   ],

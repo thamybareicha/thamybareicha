@@ -16,7 +16,7 @@
 
 <p><picture><source media="(max-width: 600px)" srcset="profile/phone/stack.webp"><img src="profile/desktop/stack.webp" width="100%" alt="Interface: TypeScript, React, Next.js, Tailwind CSS, shadcn/ui. Server: Node.js, NestJS, REST APIs, Server Actions, Docker. Data: PostgreSQL, MySQL, Prisma, Supabase. Quality: Jest, Vitest, Playwright, GitHub Actions. UX/UI: Figma, research, prototypes."></picture></p>
 
-<p><picture><source media="(max-width: 600px)" srcset="profile/phone/studying.webp"><img src="profile/desktop/studying.webp" width="100%" alt="Studying now: RAG, agents and MCP. AI Engineering, postgraduate programme, planned. Systems Analysis degree, expected March 2027. Already in production: Gemini in Econocore, for classification, chat and analysis."></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="profile/phone/studying.webp"><img src="profile/desktop/studying.webp" width="100%" alt="Studying now: RAG, agents and MCP. Data Engineering and AI, postgraduate programme, 2027. Systems Analysis degree, expected March 2027. Already in production: Gemini in Econocore, for classification, chat and analysis."></picture></p>
 
 <h3><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/phone/title-experience-dark.webp"><source media="(max-width: 600px)" srcset="profile/phone/title-experience.webp"><source media="(prefers-color-scheme: dark)" srcset="profile/desktop/title-experience-dark.webp"><img src="profile/desktop/title-experience.webp" width="100%" alt="Experience"></picture></h3>
 
