@@ -4,7 +4,7 @@
 export const hero = {
   title: ['Full stack', 'developer'],
   name: 'Thamyris Bareicha',
-  text: 'I build SaaS products from interface to database, with AI where it saves people time.',
+  text: 'I develop complete web applications with React, Next.js, TypeScript and Node.js, from the screens to the database.',
 }
 
 export const about = {
@@ -39,7 +39,7 @@ export const studying = {
   facts: [
     ['AI Engineering', 'Postgraduate programme, planned'],
     ['Systems Analysis', 'Degree, expected March 2027'],
-    ['Already in production', 'Gemini, sorting transactions in Econocore'],
+    ['Already in production', 'Gemini in Econocore: classification, chat and analysis'],
   ],
 }
 
